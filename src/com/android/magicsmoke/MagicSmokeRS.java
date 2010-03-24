@@ -239,6 +239,7 @@ class MagicSmokeRS extends RenderScriptScene implements OnSharedPreferenceChange
     
     void loadBitmap(int id, int index, String name, float alphamul, int lowcol, int highcol) {
         BitmapFactory.Options opts = new BitmapFactory.Options();
+	opts.inScaled = false;
         opts.inPreferredConfig = Bitmap.Config.ARGB_8888;
         Bitmap in = BitmapFactory.decodeResource(mResources, id, opts);
 
