@@ -26,4 +26,7 @@ LOCAL_CERTIFICATE := shared
 
 LOCAL_PROGUARD_FLAG_FILES := proguard.flags
 
+#Disable building package
+ifndef REDUCED_APPS
 include $(BUILD_PACKAGE)
+endif
